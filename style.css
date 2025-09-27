@@ -1,0 +1,427 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cold {
+  display: flex;
+}
+
+.container {
+  width: 303px;
+  height: 100vh;
+  background: rgb(219, 234, 221);
+}
+
+.profil-uz {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #d9d9d9;
+}
+.profil-uz img {
+  width: 300px;
+  height: 300px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  border-radius: 50%;
+}
+.profil-uz h1 {
+  font-size: 35px;
+  color: rgb(13, 83, 41);
+  font-family: sans-serif;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+.profil-uz .edit {
+  display: flex;
+  margin-left: 50px;
+  width: 220px;
+  text-align: center;
+  height: 55px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  gap: 20px;
+  background-color: rgb(196, 220, 211);
+  transition: all 0.5s;
+}
+.profil-uz .edit:hover {
+  background-color: rgb(13, 83, 41);
+}
+.profil-uz .edit:hover button {
+  background-color: rgb(13, 83, 41);
+}
+.profil-uz .edit button {
+  cursor: pointer;
+  border: 0px;
+  text-align: center;
+  background-color: rgb(196, 220, 211);
+  font-size: 25px;
+  color: white;
+  transition: all 0.5s;
+  border-radius: 10px;
+}
+.profil-uz .edit svg {
+  fill: white;
+  transform: translateY(-3px);
+  width: 30px;
+  height: 30px;
+}
+
+.wrapper {
+  padding: 15px 10px;
+}
+.wrapper .todo {
+  display: flex;
+  padding: 10px 10px;
+}
+.wrapper .todo h1 {
+  font-size: 40px;
+  font-weight: 400;
+  font-family: sans-serif;
+  padding: 5px 15px;
+  color: rgb(13, 83, 41);
+}
+.wrapper .tasks {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  cursor: pointer;
+  height: 50px;
+  background: rgb(196, 220, 211);
+  border-radius: 10px;
+}
+.wrapper .tasks img {
+  margin-top: 10px;
+  margin-left: 20px;
+  width: 30px;
+  height: 30px;
+}
+.wrapper .tasks p {
+  margin-top: 5px;
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgb(91, 91, 91);
+}
+.wrapper .profil {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+  cursor: pointer;
+  height: 50px;
+  color: rgb(91, 91, 91);
+  background: rgb(196, 220, 211);
+  border-radius: 10px;
+}
+.wrapper .profil img {
+  margin-top: 10px;
+  margin-left: 20px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50px;
+}
+.wrapper .profil p {
+  margin-top: 5px;
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgb(91, 91, 91);
+}
+
+.modal-uz.active {
+  transform: translateY(0px);
+  transition: all 0.8s;
+}
+
+.home-js {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.modal-uz {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.847);
+  width: 100%;
+  height: 100vh;
+  transition: all 0.8s;
+  transform: translateY(-3500px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-uz svg {
+  width: 50px;
+  min-height: 50px;
+  fill: white;
+  cursor: pointer;
+  margin-left: 370px;
+}
+.modal-uz .cart-box {
+  width: 400px;
+  height: 350px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  background-color: white;
+}
+.modal-uz .cart-box input {
+  font-size: 25px;
+  outline: none;
+  text-align: center;
+  font-weight: 900;
+  border: 1px solid rgb(52, 87, 74);
+  border-radius: 10px;
+  color: rgb(52, 87, 74);
+  padding: 10px 0px;
+  margin-bottom: 30px;
+}
+.modal-uz .cart-box button {
+  border: 0px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.5s;
+  background-color: rgb(52, 87, 74);
+  font-weight: 400;
+  font-size: 20px;
+  padding: 15px 40px;
+}
+.modal-uz .cart-box button:hover {
+  background-color: rgb(35, 121, 90);
+}
+
+.add {
+  width: 100%;
+  display: none;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.tas {
+  width: 100%;
+  height: 101px;
+  box-shadow: 1px 2px 0px 0px rgba(206, 206, 206, 0.53);
+  background: rgb(217, 217, 217);
+}
+.tas h1 {
+  font-size: 32px;
+  font-weight: 400;
+  font-family: sans-serif;
+  padding: 32px 40px;
+  color: rgb(38, 51, 46);
+}
+
+.add-cart {
+  width: 250px;
+  height: 220px;
+  border-radius: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background: rgb(196, 220, 211);
+}
+.add-cart img {
+  margin-left: 35px;
+  margin-top: 20px;
+}
+.add-cart p {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgb(52, 87, 74);
+}
+
+.qush {
+  width: 100%;
+  background-color: rgb(219, 234, 221);
+}
+.qush .veb-add {
+  padding: 30px 30px;
+}
+
+.input-add {
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(219, 234, 221);
+}
+.input-add .disp {
+  display: flex;
+  padding: 0px 30px;
+  justify-content: space-between;
+}
+.input-add .disp .trash {
+  margin-top: 35px;
+  display: none;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  fill: gray;
+  transition: all 0.5s;
+}
+.input-add .disp .trash:hover {
+  fill: red;
+}
+
+.flex {
+  display: flex;
+}
+
+.qush1 {
+  display: none;
+  width: 100%;
+  background-color: rgb(219, 234, 221);
+}
+.qush1 .veb-add1 {
+  padding: 30px 30px;
+}
+
+.add-cart1 {
+  width: 250px;
+  height: 220px;
+  border-radius: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background: rgb(196, 220, 211);
+}
+.add-cart1 input {
+  width: 220px;
+  height: 30px;
+  border: 0px;
+  outline: none;
+  color: rgb(52, 87, 74);
+  font-family: sans-serif;
+  font-size: 18px;
+  margin-left: 15px;
+  text-align: center;
+  background: rgb(196, 220, 211);
+}
+.add-cart1 button {
+  margin-top: 30px;
+  border: 0px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-left: 65px;
+  color: white;
+  transition: all 0.5s;
+  background-color: rgb(52, 87, 74);
+  font-weight: 400;
+  font-size: 20px;
+  padding: 15px 40px;
+}
+.add-cart1 button:hover {
+  background-color: rgb(35, 121, 90);
+}
+
+.modal.activ {
+  transform: translateY(0px);
+  transition: all 0.8s;
+}
+
+.modal {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.847);
+  position: absolute;
+  top: 0;
+  transition: all 0.8s;
+  left: 0;
+  display: flex;
+  transform: translateY(-3500px);
+  justify-content: center;
+  align-items: center;
+}
+.modal .svg-icon .svg {
+  transform: translateY(-10px);
+  margin-left: 480px;
+  width: 50px;
+  height: 50px;
+  fill: white;
+  cursor: pointer;
+}
+.modal .child {
+  width: 500px;
+  height: 500px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+.modal .child .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal .child div {
+  padding: 0px 20px;
+}
+.modal .child .user {
+  padding: 15px 50px;
+  border: 1px solid rgb(52, 87, 74);
+  outline: none;
+  color: rgb(52, 87, 74);
+  border-radius: 10px;
+  font-size: 25px;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 35px;
+}
+.modal .child .name {
+  padding: 15px 50px;
+  border: 1px solid rgb(52, 87, 74);
+  outline: none;
+  color: rgb(52, 87, 74);
+  border-radius: 10px;
+  font-weight: 900;
+  font-size: 25px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.modal .child .send {
+  padding: 15px 70px;
+  border: 0px;
+  font-weight: 900;
+  background-color: rgb(91, 91, 91);
+  cursor: pointer;
+  color: white;
+  font-size: 25px;
+  transition: all 0.5s;
+  border-radius: 10px;
+}
+.modal .child .send:hover {
+  background-color: rgb(52, 87, 74);
+}
+
+.name1 {
+  color: rgb(52, 87, 74);
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  padding: 20px 30px;
+}
+
+.user1 {
+  color: rgb(52, 87, 74);
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  padding: 0px 30px;
+}/*# sourceMappingURL=style.css.map */
