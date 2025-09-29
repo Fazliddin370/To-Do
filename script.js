@@ -1,3 +1,19 @@
+const cold = document.querySelector(".cold")
+cold.style.display = "none"
+
+
+const sign = document.querySelector(".sign")
+const continu = document.querySelector(".continu")
+continu.addEventListener("click", ()=>{
+    const gmail = document.querySelector(".gmail")
+    const pasword = document.querySelector(".pasword")
+    cold.style.display = "flex"
+    sign.style.display = "none"
+})
+
+
+
+
 const qush = document.querySelector(".add-cart")
 const modal = document.querySelector(".modal")
 const svg = document.querySelector(".svg")
@@ -12,19 +28,26 @@ const send = document.querySelector(".send")
 send.addEventListener("click", ()=>{
     const trash = document.querySelector(".trash")
     trash.style.display = "block"
+    const modal12 = document.querySelector(".modal")
+    // modal12.classList.remove("activ")
     const name = document.querySelector(".name")
     const name1 = document.querySelector(".name1")
     const user1 = document.querySelector(".user1")
     const user = document.querySelector(".user")
-    user1.textContent = user.value;
-    user.value = '';
-    name1.textContent = name.value;
+    if(name !== 0 && user !== 0){
+        alert("siz hali hech")
+    }else{
+        user1.textContent = user.value;
+        name1.textContent = name.value;
+        user.value = '';
+
+        name.value = '';
+    }
     trash.addEventListener("click", ()=>{
         name1.style.display = "none"
         user1.style.display = "none"
         trash.style.display = "none"
     })
-    name.value = '';
 })
 
 const add = document.querySelector(".add")
